@@ -1,0 +1,16 @@
+com\cinebook\repository\AppUserRepository.class
+com\cinebook\model\AppUser.class
+com\cinebook\controller\BookingController.class
+com\cinebook\repository\TicketDetailsRepository.class
+com\cinebook\model\TicketDetails.class
+com\cinebook\controller\MovieController.class
+com\cinebook\service\MovieService.class
+com\cinebook\controller\AuthController.class
+com\cinebook\repository\BookingRepository.class
+com\cinebook\CineBookApplication.class
+com\cinebook\model\Movie.class
+com\cinebook\model\BookingRequest.class
+com\cinebook\service\BookingService.class
+com\cinebook\repository\MovieRepository.class
+com\cinebook\model\Booking.class
+com\cinebook\repository\BookingRequestRepository.class
